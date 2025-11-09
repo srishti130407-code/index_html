@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 19</title>
+</head>
+<body>
+    <pre>
+        #include&lt;stdio.h>
+int main()
+{
+    char pass[21];
+    int i=0;
+    char ch;
+    printf("enter password (max 20 characters,press enter to exit):");
+    scanf("%c",&ch);
+    while(i<20)
+    {
+        if(ch == '\n')
+        break;
+        pass[i]=ch;
+        i++;
+    }
+    pass[i]='\0';
+    printf("your password is:%s\n",pass);
+}
+    </pre>
+</body>
+</html>

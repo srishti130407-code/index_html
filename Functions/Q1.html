@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+float add(float a, float b);
+float sub(float a, float b);
+float mul(float a, float b);
+float div(float a, float b);
+
+int main() {
+    float num1, num2;
+    // 1. Add
+    printf("Enter two numbers to add: ");
+    scanf("%f %f", &num1, &num2);
+    printf("Result = %.2f\n\n", add(num1, num2));
+    // 2. Subtract
+    printf("Enter two numbers to subtract: ");
+    scanf("%f %f", &num1, &num2);
+    printf("Result = %.2f\n\n", sub(num1, num2));
+    // 3. Add again
+    printf("Enter two numbers to add: ");
+    scanf("%f %f", &num1, &num2);
+    printf("Result = %.2f\n\n", add(num1, num2));
+    // 4. Multiply
+    printf("Enter two numbers to multiply: ");
+    scanf("%f %f", &num1, &num2);
+    printf("Result = %.2f\n\n", mul(num1, num2));
+    // 5. Subtract again
+    printf("Enter two numbers to subtract: ");
+    scanf("%f %f", &num1, &num2);
+    printf("Result = %.2f\n\n", sub(num1, num2));
+    // 6. Multiply again
+    printf("Enter two numbers to multiply: ");
+    scanf("%f %f", &num1, &num2);
+    printf("Result = %.2f\n\n", mul(num1, num2));
+    // 7. Divide
+    printf("Enter two numbers to divide: ");
+    scanf("%f %f", &num1, &num2);
+    printf("Result = %.2f\n\n", div(num1, num2));
+    // 8. Divide again
+    printf("Enter two numbers to divide: ");
+    scanf("%f %f", &num1, &num2);
+    printf("Result = %.2f\n\n", div(num1, num2));
+    // 9. Add again
+    printf("Enter two numbers to add: ");
+    scanf("%f %f", &num1, &num2);
+    printf("Result = %.2f\n\n", add(num1, num2));
+    return 0;
+}
+float add(float a, float b) {
+    return a + b;
+}
+float sub(float a, float b) {
+    return a - b;
+}
+float mul(float a, float b) {
+    return a * b;
+}
+float div(float a, float b) {
+    if (b == 0)
+        printf("Error! Division by zero.\n");
+    return a / b;
+}
+
+
+/*
+        result:
+Enter two numbers to add: 34
+65
+Result = 99.00
+
+Enter two numbers to subtract: 76
+57
+Result = 19.00
+
+Enter two numbers to add: 98
+67
+Result = 165.00
+
+Enter two numbers to multiply: 4567
+5
+Result = 22835.00
+
+Enter two numbers to subtract: 567   
+99
+Result = 468.00
+
+Enter two numbers to multiply: 548
+98
+Result = 53704.00
+
+Enter two numbers to divide: 87
+67
+Result = 1.30
+
+Enter two numbers to divide: 567
+456
+Result = 1.24
+
+Enter two numbers to add: 987
+5678
+Result = 6665.00    
+
+*/
+    </pre>
+</body>
+</html>

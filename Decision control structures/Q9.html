@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 9</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+int main() {
+    int num;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    if (num > 0) {
+        printf("The number is positive.\n");
+        printf("Absolute value = %d\n", num);
+    } 
+    else if (num < 0) {
+        printf("The number is negative.\n");
+        printf("Absolute value = %d\n", -num);
+    } 
+    else {
+        printf("The number is zero.\n");
+        printf("Absolute value = 0\n");
+    }
+
+    return 0;
+}
+
+/*
+        result:
+    Enter a number: 334
+    The number is positive.
+    Absolute value = 334        
+
+    Enter a number: -245
+    The number is negative.
+    Absolute value = 245            
+*/
+    </pre>
+</body>
+</html>

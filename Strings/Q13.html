@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 13</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+#include &lt;string.h>
+
+int main() {
+    char str1[100], str2[100];
+    int length, i;
+
+    printf("Enter first string: ");
+    scanf("%s", str1); 
+    printf("Enter second string: ");
+    scanf("%s", str2);  
+
+    length = strlen(str1) < strlen(str2) ? strlen(str1) : strlen(str2);
+
+    printf("Difference of each character (ASCII values):\n");
+    for (i = 0; i < length; i++) {
+        printf("%d ", str1[i] - str2[i]);
+    }
+    printf("\n");
+    return 0;
+}
+
+/*
+result:
+Enter first string: Strings
+Enter second string: program
+Difference of each character (ASCII values):
+-29 2 3 2 -4 6 6 
+*/
+
+    </pre>
+</body>
+</html>

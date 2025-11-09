@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 6</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+int main() {
+    char str[100];
+    int length = 0;
+
+    printf("Enter a string: ");
+    scanf("%s", str); 
+
+    while (str[length] != '\0') {
+        length++;
+    }
+    printf("Length of the string is: %d\n", length);
+    return 0;
+}
+
+/*
+result;
+Enter a string: hello
+Length of the string is: 5
+*/
+    </pre>
+</body>
+</html>

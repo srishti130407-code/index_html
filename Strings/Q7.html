@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 7</title>
+</head>
+<body>
+    <pre>
+       #include &lt;stdio.h>
+#include &lt;string.h>
+
+int main() {
+    char str1[100], str2[100];
+
+    printf("Enter first string: ");
+    scanf("%s", str1);  
+    printf("Enter second string: ");
+    scanf("%s", str2);
+
+    if (strcmp(str1, str2) == 0) {
+        printf("Strings are equal.\n");
+    } else {
+        printf("Strings are not equal.\n");
+    }
+
+    return 0;
+}
+
+/*
+result:
+Enter first string: string
+Enter second string: structures
+Strings are not equal.
+*/ 
+    </pre>
+</body>
+</html>

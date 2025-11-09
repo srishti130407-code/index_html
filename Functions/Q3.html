@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 3</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+int* getArray();
+int main() {
+    int *arr;  
+    int i;
+
+    arr = getArray();
+    printf("Array elements are:\n");
+    for (i = 0; i < 5; i++) {
+        printf("%d ", arr[i]);
+    }
+    return 0;
+}
+int* getArray() {
+    static int a[5]; 
+    int i;
+
+    printf("Enter 5 elements:\n");
+    for (i = 0; i < 5; i++) {
+        scanf("%d", &a[i]);
+    }
+    return a;  
+}
+
+/*
+    result:
+    Enter 5 elements
+6
+5
+4
+6
+7
+Array elements are:
+6 5 4 6 7 
+
+    </pre>
+</body>
+</html>

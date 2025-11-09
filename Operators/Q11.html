@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 11</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+int main() {
+    int n, i;          
+    float marks, sum = 0, average;
+
+    printf("Enter number of students: ");
+    scanf("%d", &n);
+    for (i = 1; i <= n; i++) {
+        printf("Enter marks of student %d: ", i);
+        scanf("%f", &marks);
+        sum += marks;  
+    }
+    average = sum / n;
+    printf("\nAverage marks of %d students = %.2f\n", n, average);
+    return 0;
+}
+
+/*
+    result:
+Enter number of students: 5
+Enter marks of student 1: 67
+Enter marks of student 2: 89
+Enter marks of student 3: 6
+Enter marks of student 4: 456
+Enter marks of student 5: 23
+
+Average marks of 5 students = 128.20
+*/
+
+    </pre>
+</body>
+</html>

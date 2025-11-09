@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 22</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+int main() {
+    int birth_day, birth_month, birth_year;
+    int current_day, current_month, current_year;
+    int age_years, age_months, age_days;
+    printf("Enter your date of birth (DD MM YYYY): ");
+    scanf("%d %d %d", &birth_day, &birth_month, &birth_year);
+    printf("Enter the current date (DD MM YYYY): ");
+    scanf("%d %d %d", &current_day, &current_month, &current_year);
+    if (current_day < birth_day) {
+        current_day += 30;      
+        current_month -= 1;
+    }
+    age_days = current_day - birth_day;
+    if (current_month < birth_month) {
+        current_month += 12;    
+        current_year -= 1;
+    }
+    age_months = current_month - birth_month;
+    age_years = current_year - birth_year;
+
+    printf("\nYou are %d years, %d months, and %d days old.\n", age_years, age_months, age_days);
+    if (age_years < 18)
+        printf("You are a minor.\n");
+    else if (age_years >= 18 && age_years < 60)
+        printf("You are an adult.\n");
+    else
+        printf("You are a senior citizen.\n");
+
+    return 0;
+}
+
+/*
+        result:
+Enter your date of birth (DD MM YYYY): 13 04 2007        
+Enter the current date (DD MM YYYY): 08 11 2025
+
+You are 18 years, 6 months, and 25 days old.
+You are an adult.
+*/
+    </pre>
+</body>
+</html>

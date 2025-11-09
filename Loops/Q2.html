@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 2</title>
+</head>
+<body>
+    <pre>
+        #include&lt;stdio.h>
+int main()
+{
+    int num,i,j,isPrime,flag=0;
+    printf("enter a number:");
+    scanf("%d",&num);
+    for(i=2;i<=num;i++){
+        isPrime = 1;
+        for(j=2;j<=i/2;j++){
+            if(i % j == 0){
+                isPrime=0;
+                break;
+            }
+        }
+        if(isPrime && num %i == 0){
+            printf("%d is divisible by prime number %d\n",num,i);
+            flag=1;
+        }
+    }
+    if(flag == 0){
+        printf("%d is not divisible by any prime number\n",num);
+    }
+}
+
+/*
+    result:
+enter a number:4
+4 is divisible by prime number 2
+*/
+    </pre>
+</body>
+</html>

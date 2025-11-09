@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 16</title>
+</head>
+<body>
+    <pre>
+        #include&lt;stdio.h>
+int main()
+{
+    char a,b,c;
+    printf("enter first character:");
+    scanf("%c",&a);
+    fflush(stdin);
+    printf("enter second character:");
+    scanf("%c",&b);
+    fflush(stdin);
+    if(a==b)
+    {
+        printf("they are equal");
+    }
+    else
+    {
+        c=a-b;
+        printf("the difference is %d",c);
+    }
+    return 0;
+}
+
+/*
+        result:
+    enter first character:s
+    enter second character:a
+    the difference is 18    
+*/
+
+    </pre>
+</body>
+</html>

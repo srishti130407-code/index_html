@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 8</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+int main() {
+    int arr[5]; 
+    printf("Enter 5 elements:\n");
+    for (int i = 0; i < 5; i++) {
+        printf("Element %d: ", i + 1);
+        scanf("%d", &arr[i]);
+    }
+    printf("\nOdd numbers in the array are:\n");
+    for (int i = 0; i < 5; i++) {
+        if (arr[i] % 2 != 0) { 
+            printf("%d ", arr[i]);
+        }
+    }
+    printf("\n");
+    return 0;
+}
+
+/*
+    result:
+Enter 5 elements:
+Element 1: 498
+Element 2: 7
+Element 3: 55
+Element 4: -98
+Element 5: -
+
+Odd numbers in the array are:
+7 55 
+*/
+    </pre>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 11</title>
+</head>
+<body>
+    <pre>
+ #include &lt;stdio.h>
+#include &lt;string.h>
+
+int main() {
+    char str[100];
+
+    printf("Enter a string: ");
+    scanf("%s", str);  
+
+    int length = strlen(str);
+    printf("Characters of the string:\n");
+    for (int i = 0; i < length; i++) {
+        printf("%c\n", str[i]);
+    }
+    return 0;
+}
+
+/*
+result:
+Enter a string: srishti
+Characters of the string:
+s
+r
+i
+s
+h
+t
+i
+*/
+ 
+    </pre>
+</body>
+</html>

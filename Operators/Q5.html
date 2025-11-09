@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 5</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+int main() {
+    int a, b;      
+    int sum, sub, mul, mod;
+    float div;      
+    printf("Enter two numbers for addition: ");
+    scanf("%d %d", &a, &b);
+    sum = a + b;
+    printf("Sum = %d\n", sum);
+
+    printf("\nEnter two numbers for subtraction: ");
+    scanf("%d %d", &a, &b);
+    sub = a - b;
+    printf("Difference = %d\n", sub);
+
+    printf("\nEnter two numbers for multiplication: ");
+    scanf("%d %d", &a, &b);
+    mul = a * b;
+    printf("Product = %d\n", mul);
+
+    printf("\nEnter two numbers for division: ");
+    scanf("%d %d", &a, &b);
+    if (b != 0) {
+        div = (float)a / b;    
+        printf("Quotient = %.2f\n", div);
+    } else {
+        printf("Error: Division by zero is not allowed!\n");
+    }
+
+    printf("\nEnter two numbers for remainder: ");
+    scanf("%d %d", &a, &b);
+    if (b != 0) {
+        mod = a % b;
+        printf("Remainder = %d\n", mod);
+    } else {
+        printf("Error: Modulo by zero is not allowed!\n");
+    }
+    return 0;
+}
+
+
+/*
+    result:
+Enter two numbers for addition: 45
+8
+Sum = 53
+
+Enter two numbers for subtraction: 56
+9
+Difference = 47
+
+Enter two numbers for multiplication: 23
+68
+Product = 1564
+
+Enter two numbers for division: 75
+3
+Quotient = 25.00
+
+Enter two numbers for remainder: 45
+56
+Remainder = 45
+*/
+    </pre>
+</body>
+</html>

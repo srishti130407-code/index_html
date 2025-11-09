@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+int main() {
+    int matrix[2][2]; 
+    int i, j;
+
+    printf("Enter 4 numbers:\n");
+    for (i = 0; i < 2; i++) {
+        for (j = 0; j < 2; j++) {
+            scanf("%d", &matrix[i][j]);
+        }
+    }
+    printf("\nThe 2x2 matrix is:\n");
+    for (i = 0; i < 2; i++) {
+        for (j = 0; j < 2; j++) {
+            printf("%d\t", matrix[i][j]);
+        }
+        printf("\n"); 
+    }
+
+    return 0;
+}
+    </pre>
+</body>
+</html>

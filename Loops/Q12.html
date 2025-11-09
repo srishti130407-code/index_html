@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 12</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+int main() {
+    char choice;
+    int a, b, result;
+    while (1) {
+        printf("Simple Calculator\n");
+        printf("Enter 1 for Addition\n");
+        printf("Enter 2 for Subtraction\n");
+        printf("Enter 3 for Multiplication\n");
+        printf("Enter 4 for Division\n");
+        printf("Enter 5 for Modulo\n");
+        printf("Enter Q to Quit\n");
+        printf("Enter your choice: ");
+        scanf(" %c", &choice); 
+        if (choice == 'Q' || choice == 'q') {
+            printf("Exiting the program...\n");
+            break;  
+        }
+
+        if (choice >= '1' && choice <= '5') {
+            printf("Enter two numbers: ");
+            scanf("%d %d", &a, &b);
+
+            switch (choice) {
+                case '1':
+                    result = a + b;
+                    printf("Result = %d\n", result);
+                    break;
+                case '2':
+                    result = a - b;
+                    printf("Result = %d\n", result);
+                    break;
+                case '3':
+                    result = a * b;
+                    printf("Result = %d\n", result);
+                    break;
+                case '4':
+                    if (b != 0)
+                        printf("Result = %.2f\n", (float)a / b);
+                    else
+                        printf("Error: Division by zero!\n");
+                    break;
+                case '5':
+                    if (b != 0)
+                        printf("Result = %d\n", a % b);
+                    else
+                        printf("Error: Modulo by zero!\n");
+                    break;
+            }
+        } else {
+            printf("Invalid choice! Please try again\n");
+        }
+    }
+    return 0;
+}
+
+
+/*
+    result:
+    Simple Calculator
+Enter 1 for Addition
+Enter 2 for Subtraction
+Enter 3 for Multiplication
+Enter 4 for Division
+Enter 5 for Modulo
+Enter Q to Quit
+Enter your choice: 1
+Enter two numbers: 456
+789
+Result = 1245
+Simple Calculator
+Enter 1 for Addition
+Enter 2 for Subtraction
+Enter 3 for Multiplication
+Enter 4 for Division
+Enter 5 for Modulo
+Enter Q to Quit
+Enter your choice: 2
+Enter two numbers: 45
+2
+Result = 43
+Simple Calculator
+Enter 1 for Addition
+Enter 2 for Subtraction
+Enter 3 for Multiplication
+Enter 4 for Division
+Enter 5 for Modulo
+Enter Q to Quit
+Enter your choice: 3
+Enter two numbers: 45
+12
+Result = 540
+Simple Calculator
+Enter 1 for Addition
+Enter 2 for Subtraction
+Enter 3 for Multiplication
+Enter 4 for Division
+Enter 5 for Modulo
+Enter Q to Quit
+Enter your choice: 4
+Enter two numbers: 56
+87
+Result = 0.64
+Simple Calculator
+Enter 1 for Addition
+Enter 2 for Subtraction
+Enter 3 for Multiplication
+Enter 4 for Division
+Enter 5 for Modulo
+Enter Q to Quit
+Enter your choice: 5
+Enter two numbers: 7
+34
+Result = 7
+Simple Calculator
+Enter 1 for Addition
+Enter 2 for Subtraction
+Enter 3 for Multiplication
+Enter 4 for Division
+Enter 5 for Modulo
+Enter Q to Quit
+Enter your choice: 6
+Invalid choice! Please try again
+Simple Calculator
+Enter 1 for Addition
+Enter 2 for Subtraction
+Enter 3 for Multiplication
+Enter 4 for Division
+Enter 5 for Modulo
+Enter Q to Quit
+Enter your choice: q
+Exiting the program...
+*/
+    </pre>
+</body>
+</html>

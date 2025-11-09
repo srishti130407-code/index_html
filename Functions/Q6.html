@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 6</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+void swap(int x, int y);
+
+int main() {
+    int a, b;
+
+    printf("Enter first number: ");
+    scanf("%d", &a);
+    printf("Enter second number: ");
+    scanf("%d", &b);
+
+    printf("\nBefore swapping (in main): a = %d, b = %d\n", a, b);
+
+    swap(a, b);
+
+    printf("After swapping (in main):  a = %d, b = %d\n", a, b);
+
+    return 0;
+}
+
+void swap(int x, int y) {
+    int temp;
+
+    temp = x;
+    x = y;
+    y = temp;
+
+    printf("After swapping (in function): x = %d, y = %d\n", x, y);
+}
+
+/*
+        result:
+Enter first number: 67
+Enter second number: 23
+
+Before swapping (in main): a = 67, b = 23
+After swapping (in function): x = 23, y = 67
+After swapping (in main):  a = 67, b = 23
+
+*/
+    </pre>
+</body>
+</html>

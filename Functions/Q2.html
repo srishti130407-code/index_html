@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 2</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+int main() {
+    int i, num, sum = 0;
+
+    for (i = 1; i <= 10; i++) {
+        printf("Enter number %d: ", i);
+        scanf("%d", &num);
+        sum = sum + num; 
+    }
+
+    printf("\nThe sum of 10 numbers is: %d\n", sum);
+
+    return 0;
+}
+
+/*
+    result:
+Enter number 1: 34
+Enter number 2: 87
+Enter number 3: 45
+Enter number 4: 23
+Enter number 5: 87
+Enter number 6: 0987
+Enter number 7: 678
+Enter number 8: 89
+Enter number 9: 678
+Enter number 10: 098765
+
+The sum of 10 numbers is: 101473   
+
+*/
+    </pre>
+</body>
+</html>

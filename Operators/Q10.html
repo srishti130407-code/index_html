@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 10</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+int main() {
+    char ch, upper;
+    printf("Enter a lowercase character: ");
+    scanf("%c", &ch);
+
+    if (ch >= 'a' && ch <= 'z') {
+        upper = ch - ('a' - 'A'); 
+        printf("Uppercase character: %c\n", upper);
+    } else {
+        printf("The entered character is not a lowercase letter.\n");
+    }
+
+    return 0;
+}
+
+
+/*
+    result:
+Enter a lowercase character: s
+Uppercase character: S
+*/
+    </pre>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questiion 19</title>
+</head>
+<body>
+    <pre>
+        #include&lt;stdio.h>
+int main()
+{
+    char ch;
+    printf("enter a character:");
+    scanf("%c",&ch);
+    if(ch>='A' && ch<='Z')
+    {
+        printf("it is an uppercase alphabet");
+    }
+    else if(ch>='a' && ch<='z')
+    {
+        printf("it is a lowercase alphabet");
+    }
+    else if(ch>='0' && ch<='9')
+    {
+        printf("it is a number");
+    }
+    else {
+        printf("it is a special character");
+    }
+    return 0; 
+}
+
+/*
+    result:
+    enter a character:s   
+    it is a lowercase alphabet
+*/
+    </pre>
+</body>
+</html>

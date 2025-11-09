@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 12</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+int main() {
+    float P, R, T, SI;
+    printf("Enter Principal Amount: ");
+    scanf("%f", &P);
+
+    printf("Enter Rate of Interest: ");
+    scanf("%f", &R);
+
+    printf("Enter Time (in years): ");
+    scanf("%f", &T);
+    SI = (P * R * T) / 100;
+
+    printf("\nSimple Interest = %.2f\n", SI);
+
+    return 0;
+}
+
+
+/*
+    result:
+Enter Principal Amount: 34
+Enter Rate of Interest: 77
+Enter Time (in years): 9
+
+Simple Interest = 235.62
+*/
+
+    </pre>
+</body>
+</html>

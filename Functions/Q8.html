@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 8</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+int cube(int num);
+int main() {
+    int number, result;
+    printf("Enter a number: ");
+    scanf("%d", &number);
+    result = cube(number);
+    printf("Cube of %d is %d\n", number, result);
+    return 0;
+}
+int cube(int num) {
+    return num * num * num;
+}
+
+/*
+        result:
+Enter a number: 12
+Cube of 12 is 1728
+*/
+    </pre>
+</body>
+</html>

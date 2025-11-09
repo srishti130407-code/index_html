@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 7:</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+    if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) {
+        printf("The character '%c' is an alphabet.\n", ch);
+    } else {
+        printf("The character '%c' is not an alphabet.\n", ch);
+    }
+
+    return 0;
+}
+
+/*
+        result:
+    Enter a character: s
+    The character 's' is an alphabet.  
+    
+    Enter a character: A
+    The character 'A' is an alphabet.
+
+    Enter a character: 23
+    The character '2' is not an alphabet.
+*/
+    </pre>
+</body>
+</html>

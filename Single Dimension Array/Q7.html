@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 7</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+
+int main() {
+    int n;
+    printf("Enter the number of elements in the array: ");
+    scanf("%d", &n);
+
+    int arr[n]; 
+    printf("Enter %d elements:\n", n);
+    for (int i = 0; i < n; i++) {
+        printf("Element %d: ", i + 1);
+        scanf("%d", &arr[i]);
+    }
+    for (int i = 0; i < n; i++) {
+        arr[i] = arr[i] * arr[i];
+    }
+    printf("\nArray after squaring each element:\n");
+    for (int i = 0; i < n; i++) {
+        printf("%d ", arr[i]);
+    }
+
+    printf("\n");
+    return 0;
+}
+/*
+        result:
+Enter the number of elements in the array: 5
+Enter 5 elements:
+Element 1: 345
+Element 2: 78
+Element 3: -98
+Element 4: 67
+Element 5: 0
+
+Array after squaring each element:
+119025 6084 9604 4489 0  
+
+*/
+    </pre>
+</body>
+</html>

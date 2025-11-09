@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+    <pre>
+        #include&lt;stdio.h>
+#include &lt;string.h>
+struct Student {
+    int rollNo;
+    char name[50];
+    float fee;
+    char dob[15];  
+};
+
+int main() {
+    struct Student s[50], temp;
+    int n;
+
+    printf("Enter the number of students (up to 50): ");
+    scanf("%d", &n);
+
+    if (n <= 0 || n > 50) {
+        printf("Invalid number of students.\n");
+        return 1;
+    }
+    for (int i = 0; i < n; i++) {
+        printf("\nEnter details of student %d\n", i + 1);
+
+        printf("Roll Number: ");
+        scanf("%d", &s[i].rollNo);
+
+        printf("Name: ");
+        scanf(" %[^\n]", s[i].name);  
+
+        printf("Fee: ");
+        scanf("%f", &s[i].fee);
+
+        printf("Date of Birth (DD/MM/YYYY): ");
+        scanf(" %[^\n]", s[i].dob); 
+    }
+    for (int i = 0; i < n - 1; i++) {
+        for (int j = i + 1; j < n; j++) {
+            if (s[i].rollNo > s[j].rollNo) {
+                temp = s[i];
+                s[i] = s[j];
+                s[j] = temp;
+            }
+        }
+    }
+    printf("\n Student Details");
+    printf("%-10s %-30s %-10s %-15s\n", "Roll No", "Name", "Fee", "DOB");
+
+    for (int i = 0; i < n; i++) {
+        printf("%-10d %-30s %-10.2f %-15s\n", s[i].rollNo, s[i].name, s[i].fee, s[i].dob);
+    }
+    return 0;
+}
+
+/*
+result:
+Enter the number of students (up to 50): 4
+
+Enter details of student 1
+Roll Number: 346
+Name: srishti
+Fee: 56789
+Date of Birth (DD/MM/YYYY): 13/04/2007
+
+Enter details of student 2
+Roll Number: 2345
+Name: riya
+Fee: 34567
+Date of Birth (DD/MM/YYYY): 21/12/2007
+
+Enter details of student 3
+Roll Number: 345
+Name: arun
+Fee: 34567
+Date of Birth (DD/MM/YYYY): 31/08/2006
+
+Enter details of student 4
+Roll Number: 87654
+Name: ajay
+Fee: 234567
+Date of Birth (DD/MM/YYYY): 14/06/2005
+
+ Student DetailsRoll No    Name                           Fee        DOB            
+345        arun                           34567.00   31/08/2006     
+346        srishti                        56789.00   13/04/2007     
+2345       riya                           34567.00   21/12/2007     
+87654      ajay                           234567.00  14/06/2005  
+*/
+    </pre>
+</body>
+</html>

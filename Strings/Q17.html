@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Question 17</title>
+</head>
+<body>
+    <pre>
+        #include&lt;stdio.h>
+#include &lt;string.h>
+
+int main() {
+    char str[100];
+    int index;
+
+    printf("Enter a string: ");
+    scanf("%s", str); 
+    printf("Enter an index (bound number): ");
+    scanf("%d", &index);
+
+    int length = strlen(str);
+    if (index >= 0 && index < length) {
+        printf("Character at index %d: %c\n", index, str[index]);
+    } else {
+        printf("Out of bound\n");
+    }
+    return 0;
+}
+
+/*
+result:
+Enter a string: hello
+Enter an index (bound number): 4
+Character at index 4: o
+*/
+    </pre>
+</body>
+</html>

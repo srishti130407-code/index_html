@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 14</title>
+</head>
+<body>
+    <pre>
+        #include&lt;stdio.h>
+int main()
+{
+    int x;
+    printf("enter the number of days in month:");
+    scanf("%d",&x);
+
+    if(x==30)
+    {
+        printf("april\njune\nseptember\nnovember");
+    }
+    else if(x==31)
+    {
+        printf("january\nmarch\nmay\njuly\naugust\noctober\ndecember");
+    }
+    else if(x==28 || x==29){
+        printf("february");
+    }
+    else{
+        printf("invalid");
+    }
+    return 0;
+
+}
+
+/*
+        result:
+    enter the number of days in month:30
+    april
+    june
+    september
+    november  
+    
+    enter the number of days in month:31
+    january
+    march
+    may
+    july
+    august
+    october
+    december
+
+    enter the number of days in month:28
+    february
+*/
+    </pre>
+</body>
+</html>
+

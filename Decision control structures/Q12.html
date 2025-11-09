@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 12</title>
+</head>
+<body>
+    <pre>
+        #include&lt;stdio.h>
+int main()
+{
+    char a,b,c,d;
+    printf("enter a character:");
+    scanf("%c",&a);
+    fflush(stdin);
+    printf("enter a character:");
+    scanf("%c",&b);
+    fflush(stdin);
+    printf("enter a character:");
+    scanf("%c",&c);
+    fflush(stdin);
+    printf("enter a character:");
+    scanf("%c",&d);
+    fflush(stdin);
+    if(a==b&&b==c&&c==d)
+    {
+        printf("they all are equal");
+    }
+    else{
+        printf("they are not equal");
+    }
+    return 0;
+}
+
+/*
+        result:
+    enter a character:a
+    enter a character:s
+    enter a character:r
+    enter a character:t
+    they are not equal
+*/
+    </pre>
+</body>
+</html>

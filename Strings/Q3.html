@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 3</title>
+</head>
+<body>
+    <pre>
+       #include &lt;stdio.h>
+
+int main() {
+    char str[200];
+
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+    int i = 0;
+    if (str[i] >= 'a' && str[i] <= 'z') {
+        str[i] = str[i] - 32;
+    }
+    for (i = 1; str[i] != '\0'; i++) {
+        if (str[i] >= 'A' && str[i] <= 'Z') {
+            str[i] = str[i] + 32;
+        }
+    }
+    printf("Sentence case: %s\n", str);
+    return 0;
+}
+/*
+RESULT:
+Enter a string: hello welcome to strings 
+Sentence case: Hello welcome to strings
+*/ 
+    </pre>
+</body>
+</html>

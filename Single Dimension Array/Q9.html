@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 9</title>
+</head>
+<body>
+    <pre>
+        #include &lt;stdio.h>
+int main() {
+    int arr[5];   
+    int sum = 0; 
+    printf("Enter 5 elements:\n");
+    for (int i = 0; i < 5; i++) {
+        printf("Element %d: ", i + 1);
+        scanf("%d", &arr[i]);
+        sum += arr[i];  
+    }
+    printf("\nSum of all elements = %d\n", sum);
+    return 0;
+}
+
+
+/*
+    result:
+Enter 5 elements:
+Element 1: 12
+Element 2: 5
+Element 3: 43
+Element 4: 8
+Element 5: 8
+
+Sum of all elements = 76
+*/
+    </pre>
+</body>
+</html>

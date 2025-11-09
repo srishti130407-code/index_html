@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 6:</title>
+</head>
+<body>
+    <pre>
+        #include&lt;stdio.h>
+int main()
+{
+    int num;
+    printf("enter the number:");
+    scanf("%d",&num);
+
+    if(num>0)
+    {
+        num = -num;
+        printf("after conversion the number is %d",num);
+    }
+    else if(num<0)
+    {
+        num = -num;
+        printf("after conversion the number is %d",num);
+    }
+    else{
+        printf("number is zero");
+    }
+    return 0;
+}    
+
+/*
+        result:
+    enter the number:8765
+    after conversion the number is -8765
+
+    enter the number:-4756 
+    after conversion the number is 4756
+
+*/
+    </pre>
+</body>
+</html>
